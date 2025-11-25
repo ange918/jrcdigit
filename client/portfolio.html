@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - JRC DIGIT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo"><i class='bx bx-code-alt'></i> JRC<span>DIGIT</span></a>
+                <div class="menu-toggle"><i class='bx bx-menu'></i></div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 50vh; background-image: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=1920&q=80');">
+        <div class="container hero-content">
+            <h1>Notre <span>Portfolio</span></h1>
+            <p>Explorez nos dernières réalisations</p>
+        </div>
+    </section>
+
+    <section class="portfolio">
+        <div class="container">
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="web">Sites Web</button>
+                <button class="filter-btn" data-filter="design">Flyers & Affiches</button>
+                <button class="filter-btn" data-filter="music">Musique</button>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Web -->
+                <div class="portfolio-item web">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Projet Web">
+                    <div class="portfolio-overlay">
+                        <h3>E-Commerce Shop</h3>
+                        <p>Site de vente en ligne</p>
+                    </div>
+                </div>
+                <!-- Design -->
+                <div class="portfolio-item design">
+                    <img src="https://images.unsplash.com/photo-1626785774573-4b799314346d?auto=format&fit=crop&w=600&q=80" alt="Projet Design">
+                    <div class="portfolio-overlay">
+                        <h3>Soirée Jazz</h3>
+                        <p>Affiche événementielle</p>
+                    </div>
+                </div>
+                <!-- Music -->
+                <div class="portfolio-item music">
+                    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=600&q=80" alt="Projet Musique">
+                    <div class="portfolio-overlay">
+                        <h3>Jingle Radio</h3>
+                        <p>Identité sonore</p>
+                    </div>
+                </div>
+                 <!-- Web -->
+                 <div class="portfolio-item web">
+                    <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=600&q=80" alt="Projet Web">
+                    <div class="portfolio-overlay">
+                        <h3>Portfolio Artiste</h3>
+                        <p>Site vitrine</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">&copy; 2025 JRC DIGIT.</div>
+        </div>
+    </footer>
+    <script src="/js/script.js"></script>
+</body>
+</html>
