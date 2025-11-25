@@ -183,6 +183,15 @@ nav {
     margin-right: auto;
 }
 
+/* New Hero Buttons Styles */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
 /* STATS SECTION */
 .stats {
     padding: 60px 0;
@@ -631,5 +640,17 @@ footer {
     
     .about-content, .contact-container {
         grid-template-columns: 1fr;
+    }
+
+    /* Hero Buttons Mobile Stack */
+    .hero-buttons {
+        flex-direction: column;
+        gap: 20px; /* More space between stacked buttons */
+    }
+    
+    .hero-buttons .btn {
+        width: 100%;
+        display: block;
+        text-align: center;
     }
 }
